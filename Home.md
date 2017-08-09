@@ -48,8 +48,8 @@ Here are some tutorials about Flowpython.
   the default mode is `[==]`.
   ```python
     condic[] list(range(0,100)):
-       +[]
-       case (a,*b,c) =>
+      +[]
+      case (a,*b,c) =>
              assert a==0 and b == list(range(1,99)) and c == 99 
 
     condic 1:
