@@ -67,7 +67,6 @@ Here are some tutorials about Flowpython.
       case int => assert type(1) == int
 
     condic 1:
-
       (.x->x+3)
       case 1   => 
              assert x+3 ==  1 where:
