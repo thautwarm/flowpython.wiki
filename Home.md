@@ -96,6 +96,19 @@ Here are some tutorials about Flowpython.
        case (a,b):(5,10) =>
                assert (a,b) > (5,10)
   ```
+
+  - arrow transform
+
+  ```python
+    >> 1 -> _
+    >> 1
+    
+    >> 1 -> _+2
+    >> 2
+    
+    >> range(200) -> map(.x->x+1, _) -> list(_)
+    >> [2,3,4,5,6,7,...
+  ```
    
 ## To Be Continued
 
