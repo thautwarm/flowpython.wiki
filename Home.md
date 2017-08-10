@@ -96,8 +96,7 @@ Here are some tutorials about Flowpython.
        case (a,b):(5,10) =>
                assert (a,b) > (5,10)
   ```
-
-  - arrow transform
+- `arrow transform`
 
   ```python
     >> 1 -> _
