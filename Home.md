@@ -108,6 +108,14 @@ Here are some tutorials about Flowpython.
     >> range(200) -> map(.x->x+1, _) -> list(_)
     >> [2,3,4,5,6,7,...
   ```
+
+- `matching filter`
+  
+   ```python
+   condic +(type) [1,3,5]:
+      case (*a,b)->a:list => print("type(a) == list")
+      otherwise           => raise False, "excuse me??"
+   ```
    
 ## To Be Continued
 
