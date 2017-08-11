@@ -85,6 +85,8 @@ Here are some tutorials about Flowpython.
        case (*a,b):(int,int,int) =>
               assert [*a,b] == x and tomap(type)(x) == [int,int,int] where:
                   x = [1,2,3]
+       case (*a,b)-> a:list      =>
+              pass
 
     condic +[in] 1:
        case a:{1,2,3} => 
