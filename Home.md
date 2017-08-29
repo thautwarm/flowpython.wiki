@@ -121,7 +121,7 @@ Here are some tutorials about Flowpython.
 
 - `Branches`
    
-   ```
+   ```python
    environ = dict(c = 'd', d = 'e')
    otherwise = True
    x = r where:
@@ -134,7 +134,7 @@ Here are some tutorials about Flowpython.
 
 
 - `Pipeline`
-   ```
+   ```python
    1 ->> add1 => mul3 => div4 where:
         add1 = . x -> x+1
         mul3 = . x -> x*3
