@@ -118,6 +118,33 @@ Here are some tutorials about Flowpython.
       case (*a,b)->a:list => print("type(a) == list")
       otherwise           => raise False, "excuse me??"
    ```
+
+- `Branches`
+   
+   ```
+   environ = dict(c = 'd', d = 'e')
+   otherwise = True
+   x = r where:
+     | environ['c'] ==  'c'  => r = 1
+     | environ['d'] ==  'd'  => r = 2
+     | otherwise             => r = 3
+   x ->> print # See pipeline grammar in next section. 
+   >> 3
+   ``` 
+
+
+- `Pipeline`
+   ```
+   1 ->> add1 => mul3 => div4 where:
+        add1 = . x -> x+1
+        mul3 = . x -> x*3
+        div4 = . x -> x/4
+   >> 1.5
+   
+   range(100) ->> flow_map(.x->%2) => flow_filter(.x->x) => len
+   # [1..100] -> [0,1,0,1..] -> [1,1,1,1..] -> 50 
+   >> 50
+   ```
    
 ## To Be Continued
 
